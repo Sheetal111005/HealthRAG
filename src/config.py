@@ -11,9 +11,30 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-# Load variables from .env located at the project root.
+# Load variables from .env located at the project root (used for local runs).
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(PROJECT_ROOT / ".env")
+
+
+def _load_streamlit_secrets() -> None:
+    """When deployed on Streamlit Cloud there is no .env file; the API key is
+    provided through Streamlit's Secrets manager instead. Bridge those secrets
+    into environment variables so the rest of this module works unchanged.
+    Safe no-op when Streamlit (or a secrets file) is not available.
+    """
+    try:
+        import streamlit as st
+
+        for key in ("LLM_PROVIDER", "GROQ_API_KEY", "GROQ_MODEL",
+                    "OLLAMA_MODEL", "OLLAMA_BASE_URL", "EMBEDDING_MODEL",
+                    "TOP_K", "CONFIDENCE_THRESHOLD"):
+            if not os.getenv(key) and key in st.secrets:
+                os.environ[key] = str(st.secrets[key])
+    except Exception:
+        pass  # not running under Streamlit, or no secrets configured
+
+
+_load_streamlit_secrets()
 
 # --- Paths ---
 DOCUMENTS_DIR = PROJECT_ROOT / "data" / "documents"
