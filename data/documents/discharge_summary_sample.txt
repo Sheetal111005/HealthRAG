@@ -1,0 +1,35 @@
+TITLE: Hospital Discharge Summary (Sample)
+SOURCE TYPE: Discharge summary (synthetic, for educational use only)
+
+PATIENT: Anonymous, 64-year-old male
+ADMISSION DATE: 2024-05-02   DISCHARGE DATE: 2024-05-07
+
+ADMITTING DIAGNOSIS
+Newly diagnosed atrial fibrillation with rapid ventricular response, and newly elevated blood
+pressure.
+
+HOSPITAL COURSE
+The patient presented with palpitations and shortness of breath. ECG confirmed atrial
+fibrillation. Rate was controlled with a beta-blocker. Blood pressure on admission was
+Stage 2 range (158/96 mmHg). Echocardiogram showed preserved ejection fraction.
+Anticoagulation was started for stroke prevention.
+
+DISCHARGE DIAGNOSES
+1. Atrial fibrillation
+2. Stage 2 hypertension
+3. Type 2 diabetes mellitus (pre-existing)
+
+DISCHARGE MEDICATIONS
+- Warfarin, dose adjusted to a target INR of 2.0 to 3.0.
+- Metoprolol (beta-blocker) for rate control.
+- Amlodipine and lisinopril for blood pressure control.
+- Metformin 1000 mg twice daily (continued from before admission).
+
+FOLLOW-UP INSTRUCTIONS
+- INR check in the anticoagulation clinic within 3 to 5 days.
+- Keep dietary vitamin K intake consistent.
+- Blood pressure recheck within 2 to 4 weeks.
+- Report any unusual bleeding, black stools, or severe headache immediately.
+
+DISCLAIMER: This document is synthetic content created for a student GenAI project and must
+not be used for real clinical decision-making.

@@ -1,0 +1,45 @@
+TITLE: Clinical Guideline — Management of Hypertension in Adults
+SOURCE TYPE: Clinical practice guideline (synthetic, for educational use only)
+VERSION: 2024
+
+1. DEFINITION AND STAGING
+Hypertension is defined as a sustained office blood pressure (BP) of 140/90 mmHg or higher.
+- Normal: below 120/80 mmHg
+- Elevated: systolic 120-129 and diastolic below 80 mmHg
+- Stage 1 hypertension: systolic 130-139 or diastolic 80-89 mmHg
+- Stage 2 hypertension: systolic 140 or higher, or diastolic 90 or higher
+
+2. LIFESTYLE MODIFICATION (FIRST LINE FOR ALL PATIENTS)
+- Reduce dietary sodium to less than 2 grams per day.
+- Follow the DASH diet (rich in fruits, vegetables, and low-fat dairy).
+- Aim for at least 150 minutes of moderate aerobic activity per week.
+- Limit alcohol and achieve a body mass index below 25 kg/m2.
+
+3. PHARMACOLOGICAL TREATMENT
+First-line agents for most adults are one of the following classes:
+- Thiazide diuretics (e.g., hydrochlorothiazide)
+- ACE inhibitors (e.g., lisinopril)
+- Angiotensin receptor blockers (ARBs, e.g., losartan)
+- Calcium channel blockers (e.g., amlodipine)
+
+For Stage 2 hypertension, initiate therapy with TWO first-line agents from different classes.
+ACE inhibitors and ARBs should NOT be combined together due to risk of kidney injury and
+hyperkalemia.
+
+4. BLOOD PRESSURE TARGETS
+- General adult target: below 130/80 mmHg.
+- Adults aged 65 and older (otherwise healthy): systolic target below 130 mmHg.
+- Patients with chronic kidney disease or diabetes: below 130/80 mmHg.
+
+5. SPECIAL POPULATIONS
+- Pregnancy: ACE inhibitors and ARBs are CONTRAINDICATED. Preferred agents are labetalol,
+  nifedipine, and methyldopa.
+- Black adults without heart failure or CKD: a thiazide diuretic or calcium channel blocker is
+  preferred as initial therapy over ACE inhibitors.
+
+6. MONITORING
+Recheck BP within 2-4 weeks of starting or changing therapy. Monitor serum potassium and
+creatinine within 2-4 weeks of starting an ACE inhibitor, ARB, or diuretic.
+
+DISCLAIMER: This document is synthetic content created for a student GenAI project and must
+not be used for real clinical decision-making.

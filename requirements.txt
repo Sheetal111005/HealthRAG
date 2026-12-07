@@ -1,0 +1,21 @@
+# --- Core LLM / orchestration (all open-source libraries) ---
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-groq>=0.2.0          # Groq free API serving OPEN-WEIGHT models (Llama/Mistral/Gemma)
+langchain-ollama>=0.2.0        # Optional: run an open model fully locally, no API
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+
+# --- Vector store + embeddings ---
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+
+# --- Document loading ---
+pypdf>=4.0.0
+
+# --- UI ---
+streamlit>=1.37.0
+
+# --- Utils ---
+python-dotenv>=1.0.0

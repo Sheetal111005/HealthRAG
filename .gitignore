@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Built vector index
+vectorstore/
+
+# Caches
+.cache/
+*.log
+
+# Claude Code local settings
+.claude/

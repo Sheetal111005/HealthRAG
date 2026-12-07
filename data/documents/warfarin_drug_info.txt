@@ -1,0 +1,38 @@
+TITLE: Drug Information Sheet — Warfarin
+SOURCE TYPE: Drug information monograph (synthetic, for educational use only)
+
+CLASS: Vitamin K antagonist (oral anticoagulant)
+
+INDICATION
+Prevention and treatment of venous thromboembolism, and stroke prevention in atrial
+fibrillation and mechanical heart valves.
+
+MECHANISM OF ACTION
+Inhibits vitamin K-dependent clotting factors (II, VII, IX, and X), reducing the blood's
+ability to form clots.
+
+MONITORING
+Warfarin therapy is monitored using the International Normalized Ratio (INR).
+- Target INR for most indications: 2.0 to 3.0.
+- Target INR for mechanical mitral valves: 2.5 to 3.5.
+Check INR frequently when starting and after any dose or interacting-drug change.
+
+DIETARY INTERACTION
+Foods high in vitamin K (e.g., leafy green vegetables such as spinach and kale) can REDUCE
+warfarin's effect. Patients should keep vitamin K intake CONSISTENT rather than avoiding it.
+
+KEY DRUG INTERACTIONS
+- Antibiotics (e.g., ciprofloxacin, metronidazole) can INCREASE the INR and bleeding risk.
+- NSAIDs and aspirin increase bleeding risk and should be used with caution.
+- Amiodarone increases warfarin effect; the warfarin dose usually needs to be reduced.
+
+MAJOR RISK: BLEEDING
+The most important adverse effect is bleeding. A markedly elevated INR or active bleeding may
+be reversed with vitamin K and, in emergencies, prothrombin complex concentrate.
+
+PREGNANCY
+Warfarin is CONTRAINDICATED in pregnancy because it can cross the placenta and cause fetal
+harm. Low-molecular-weight heparin is preferred instead.
+
+DISCLAIMER: This document is synthetic content created for a student GenAI project and must
+not be used for real clinical decision-making.

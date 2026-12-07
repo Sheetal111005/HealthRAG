@@ -1,0 +1,38 @@
+TITLE: Drug Information Sheet — Metformin
+SOURCE TYPE: Drug information monograph (synthetic, for educational use only)
+
+CLASS: Biguanide (oral antihyperglycemic)
+
+INDICATION
+First-line treatment of type 2 diabetes mellitus, used together with diet and exercise.
+
+MECHANISM OF ACTION
+Decreases hepatic glucose production and improves peripheral insulin sensitivity. It does not
+stimulate insulin secretion, so it rarely causes hypoglycemia when used alone.
+
+DOSING
+- Typical starting dose: 500 mg once or twice daily with meals.
+- Titrate gradually; maximum recommended dose is 2000-2550 mg per day in divided doses.
+- Extended-release forms may be dosed once daily to improve tolerability.
+
+COMMON SIDE EFFECTS
+Nausea, diarrhea, abdominal discomfort, and a metallic taste. These are usually dose-related
+and improve over time or with the extended-release form.
+
+SERIOUS RISK: LACTIC ACIDOSIS
+Rare but serious. Risk increases with kidney impairment, dehydration, excessive alcohol use,
+and acute illness.
+
+CONTRAINDICATIONS AND CAUTIONS
+- Do NOT use if estimated GFR is below 30 mL/min/1.73m2.
+- Temporarily withhold metformin before and after iodinated contrast imaging in at-risk patients.
+- Use with caution with excessive alcohol intake.
+
+KEY INTERACTIONS
+Metformin may reduce vitamin B12 absorption with long-term use; periodic B12 monitoring is
+advised. It is generally safe to combine with insulin, sulfonylureas, SGLT2 inhibitors, and
+GLP-1 receptor agonists, though combining with a sulfonylurea or insulin increases the chance
+of hypoglycemia.
+
+DISCLAIMER: This document is synthetic content created for a student GenAI project and must
+not be used for real clinical decision-making.

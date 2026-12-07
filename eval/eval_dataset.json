@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is the target INR range for most patients on warfarin?",
+    "relevant_sources": ["warfarin_drug_info.txt"],
+    "expected_points": ["2.0 to 3.0"]
+  },
+  {
+    "question": "What is the first-line medication for type 2 diabetes and why is it preferred?",
+    "relevant_sources": ["diabetes_guideline.txt", "metformin_drug_info.txt"],
+    "expected_points": ["metformin", "does not usually cause hypoglycemia"]
+  },
+  {
+    "question": "Which blood pressure medications are contraindicated in pregnancy?",
+    "relevant_sources": ["hypertension_guideline.txt"],
+    "expected_points": ["ACE inhibitors", "ARBs"]
+  },
+  {
+    "question": "Compare how diet affects warfarin versus how diet is used in hypertension management.",
+    "relevant_sources": ["warfarin_drug_info.txt", "hypertension_guideline.txt"],
+    "expected_points": ["vitamin K", "DASH diet", "sodium"]
+  },
+  {
+    "question": "What follow-up was arranged for the patient in the discharge summary and what medications were they sent home on?",
+    "relevant_sources": ["discharge_summary_sample.txt"],
+    "expected_points": ["INR check", "warfarin", "metformin"]
+  },
+  {
+    "question": "What is the recommended dose of ibuprofen for a child with a fever?",
+    "relevant_sources": [],
+    "expected_points": ["documents do not provide this information"]
+  }
+]
