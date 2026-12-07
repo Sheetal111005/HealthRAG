@@ -160,6 +160,6 @@ Drop `.txt` or `.pdf` files into `data/documents/` and re-run
 
 ## ⚠️ Disclaimer
 
-All bundled documents are **synthetic** and created for this course project.
+All bundled documents are **synthetic** and created for the course project.
 This system is a learning demo and **must not be used for real medical
 decision-making.**
